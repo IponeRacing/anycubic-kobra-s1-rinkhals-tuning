@@ -128,9 +128,13 @@ To undo a change, delete its block and restart.
 
 ## Funssor aluminium bed
 
+<img src="images/funssor-bed-kit.jpg" alt="Funssor aluminium bed kit for the Kobra S1: 8 mm aluminium plate, magnetic sheet, 1000 W silicone heater and springs" width="320" align="right">
+
 The [`funssor/`](funssor/printer.custom.funssor.cfg) file is only for the Funssor bed: 8 mm aluminium plate, 1000 W mains silicone heater, NTC3950 sensor, 4 spring screws. It sets the bed PID measured on our bed at 65 °C, and reduces the Z travel to 247 mm (253 stock) because the plate is thicker. Run your own `PID_CALIBRATE HEATER=heater_bed TARGET=65` and use your values: every bed is a little different.
 
 With this bed, the springs give way a little when probing, so the measured zero sits below the real surface. Our first layer is right with an Orca Z offset of −0.02 (`install_presets.py --funssor`).
+
+<br clear="right">
 
 ## Pitfalls
 

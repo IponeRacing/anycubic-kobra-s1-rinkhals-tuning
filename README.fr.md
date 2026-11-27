@@ -130,9 +130,13 @@ Pour annuler un changement, supprimez son bloc et redémarrez.
 
 ## Plateau alu Funssor
 
+<img src="images/funssor-bed-kit.jpg" alt="Kit plateau alu Funssor pour Kobra S1 : plaque d'aluminium de 8 mm, feuille magnétique, chauffe silicone 1000 W et ressorts" width="320" align="right">
+
 Le fichier [`funssor/`](funssor/printer.custom.funssor.cfg) ne vaut que pour le plateau Funssor : plaque d'aluminium de 8 mm, chauffe silicone 1000 W sur le secteur, sonde NTC3950, 4 vis à ressorts. Il pose la régulation de chauffe mesurée sur notre plateau à 65 °C, et ramène la course en Z à 247 mm (253 d'origine) parce que la plaque est plus épaisse. Faites votre propre `PID_CALIBRATE HEATER=heater_bed TARGET=65` et gardez vos valeurs : chaque plateau est un peu différent.
 
 Avec ce plateau, les ressorts cèdent un peu au palpage : le zéro mesuré se trouve sous la vraie surface. Notre première couche est juste avec un Z offset Orca de −0,02 (`install_presets.py --funssor`).
+
+<br clear="right">
 
 ## Pièges
 
