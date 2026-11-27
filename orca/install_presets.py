@@ -61,7 +61,7 @@ machine = {
     # real filament changes during the print stay handled by the firmware
     "change_filament_gcode": "{if previous_extruder >= 0}T[next_extruder] ; change extruder{endif}",
     "printer_notes": "Kobra S1 + ACE Pro, Rinkhals, FAST start without G9111. "
-                     "https://github.com/IponeRacing/kobra-s1-rinkhals-tuning",
+                     "https://github.com/IponeRacing/anycubic-kobra-s1-rinkhals-tuning",
 }
 
 process = {

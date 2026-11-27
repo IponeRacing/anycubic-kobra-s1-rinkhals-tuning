@@ -1,4 +1,4 @@
-# Réglages Kobra S1 + Rinkhals
+# Réglages Anycubic Kobra S1 + Rinkhals
 
 [English](README.md) · Français
 

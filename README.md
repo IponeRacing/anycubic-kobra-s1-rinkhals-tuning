@@ -1,4 +1,4 @@
-# Kobra S1 + Rinkhals tuning
+# Anycubic Kobra S1 + Rinkhals tuning
 
 English · [Français](README.fr.md)
 
