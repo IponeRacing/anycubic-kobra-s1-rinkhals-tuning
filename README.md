@@ -164,7 +164,7 @@ Free to download:
 
 ## Thanks
 
-- [Rinkhals](https://github.com/rinkhals-community/Rinkhals) and its community, who make all this possible. Docs: [rinkhals-community.github.io/Rinkhals](https://rinkhals-community.github.io/Rinkhals/).
+- [Rinkhals](https://github.com/rinkhals-community/Rinkhals), now maintained by its community (current repository: [rinkhals-community/Rinkhals](https://github.com/rinkhals-community/Rinkhals)), and [jbatonnet](https://github.com/jbatonnet), who created it. They make all this possible. Docs: [rinkhals-community.github.io/Rinkhals](https://rinkhals-community.github.io/Rinkhals/).
 - On the drucktipps3d forum: Spegeli, Kreativling and theMechanic for the start code without `G9111`, MPC561 for the ACE values and input shaper limits, and the Funssor users who shared their probing settings.
 - si1m4ri11i0n and Ridethesky for the nozzle wiping idea.
 

@@ -166,7 +166,7 @@ Gratuite à télécharger :
 
 ## Merci
 
-- À [Rinkhals](https://github.com/rinkhals-community/Rinkhals) et à sa communauté, sans qui rien de tout ça n'existerait. Documentation : [rinkhals-community.github.io/Rinkhals](https://rinkhals-community.github.io/Rinkhals/).
+- À [Rinkhals](https://github.com/rinkhals-community/Rinkhals), aujourd'hui maintenu par sa communauté (dépôt actuel : [rinkhals-community/Rinkhals](https://github.com/rinkhals-community/Rinkhals)), et à [jbatonnet](https://github.com/jbatonnet), qui l'a créé. Sans eux, rien de tout ça n'existerait. Documentation : [rinkhals-community.github.io/Rinkhals](https://rinkhals-community.github.io/Rinkhals/).
 - Sur le forum drucktipps3d : à Spegeli, Kreativling et theMechanic pour le démarrage sans `G9111`, à MPC561 pour les valeurs de l'ACE et les limites d'input shaper, et aux utilisateurs Funssor qui ont partagé leurs réglages de palpage.
 - À si1m4ri11i0n et Ridethesky pour l'idée de l'essuyage de la buse.
 
