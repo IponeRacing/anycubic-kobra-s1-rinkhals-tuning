@@ -151,7 +151,7 @@ With this bed, the springs give way a little when probing, so the measured zero 
 
 <img src="images/spool-master-workshop.png" alt="Spool Master showing a Kobra S1 with its four ACE slots and the spool loaded in each" width="300" align="right">
 
-We built [Spool Master](https://engageengine.ch/en/spool-master.html), a filament inventory app for iPhone and Android, and it knows the Kobra S1 under Rinkhals well:
+We built [Spool Master](https://spoolmaster.app/en/), a filament inventory app for iPhone and Android, and it knows the Kobra S1 under Rinkhals well:
 
 - it connects to Moonraker on your network and shows the four ACE slots with the spool loaded in each;
 - after each print, it takes the filament used from the right spool, per slot, from the G-code;
